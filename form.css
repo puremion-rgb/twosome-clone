@@ -1,0 +1,203 @@
+:root {
+  /* 색상 */
+  --color-primary: #f05174;
+  --color-bg: #ffffff;
+  --color-gray: #e0e0e0;
+  --color-border: #e7e7e7;
+  --color-text: #000000;
+  --color-text-light: #999999;
+
+  /* 사이즈 */
+  --header-height: 56px;
+  --bottom-nav-height: 60px;
+  --max-width: 800px;
+
+  /* 여백 */
+  --padding-side: 16px;
+  --padding-box: 20px;
+
+  /* 폰트 */
+  --font-size-small: 13px;
+  --font-size-base: 15px;
+  --font-weight-bold: 800;
+}
+
+.twosome-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  max-width: none;
+  left: 50%;
+  transform: translateX(-50%);
+  height: var(--header-height);
+  background: var(--color-bg);
+  display: flex;
+  align-items: center;
+  padding: 0 var(--padding-side);
+}
+
+.logo-text {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-weight: var(--font-weight-bold);
+}
+
+.main-buttom {
+  background: none;
+  border: none;
+  font-size: 18px;
+}
+
+.text-box {
+  display: flex;
+  flex-direction: column;
+  padding: 0 var(--padding-box);
+  background: var(--color-bg);
+}
+
+.text-box h3 {
+  text-align: center;
+  width: 100%;
+}
+
+.login-box {
+  width: 100%;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-box {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 0;
+  border: none;
+  border-bottom: 1px solid var(--color-border);
+  font-size: var(--font-size-base);
+  background: transparent;
+}
+
+.input-box:focus {
+  outline: none;
+  border-color: var(--color-text);
+}
+
+.login-btn {
+  padding: 12px;
+  border: none;
+  background: var(--color-text);
+  color: var(--color-bg);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-base);
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  opacity: 0.9;
+}
+
+.text-massage {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.search {
+  font-size: var(--font-size-small);
+  color: var(--color-text-light);
+  display: flex;
+  align-items: center;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.sns {
+  display: flex;
+  align-items: center;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.first {
+  font-size: var(--font-size-base);
+  display: flex;
+  margin: 0;
+  padding: 10px;
+}
+
+.first-start {
+  width: 100%;
+  margin: 0 auto;
+  display: block;
+  padding: 12px;
+  border: 2px solid var(--color-text);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-base);
+  cursor: pointer;
+}
+
+.highlight {
+  color: var(--color-primary);
+}
+
+.input-wrap {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  width: 100%;
+  padding: 12px 40px 12px 0;
+  border: none;
+  border-bottom: 1px solid var(--color-gray);
+  font-size: 15px;
+  background: transparent;
+}
+
+.input-box:focus {
+  outline: none;
+  border-bottom: 2px solid var(--color-text-light);
+}
+
+.input-icon {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 26px;
+  background: var(--color-border);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+}
+
+.auto img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.main-buttom {
+  text-decoration: none;
+  color: inherit;
+  background: none;
+  border: none;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
